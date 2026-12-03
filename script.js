@@ -1,7 +1,8 @@
 console.log("script jalan");
 
-
+let ukuranDipilih ="";
 const daftarUkuran = document.querySelectorAll(".ukuran li");
+const teksUkuran = document.getElementById("ukuranTerpilih");
 
 daftarUkuran.forEach(function (item){
     item.addEventListener("click", function(){
@@ -9,6 +10,8 @@ daftarUkuran.forEach(function (item){
             i.classList.remove("dipilih");
         });
         item.classList.add("dipilih");
+        ukuranDipilih = item.textContent;
+        teksUkuran.textContent = ukuranDipilih;
     });
 });
 
@@ -35,6 +38,19 @@ document.getElementById("kurang").addEventListener("click", function() {
         jumlah = jumlah - 1; 
     }
     perbarui();
+});
+
+const pesan = document.getElementById("pesan");
+
+document.getElementById("beli").addEventListener("click", function (){
+    console.log("beli diklik");
+    if(ukuranDipilih === "") {
+        pesan.textContent = "Pilih ukuran dulu ya";
+    } else {
+        pesan.textContent =
+            "pesanan: " + jumlah + " kaos ukuran " + ukuranDipilih +
+            ", total Rp " + (jumlah * hargaSatuan).toLocaleString("id-ID");
+    }
 });
 
 perbarui();
