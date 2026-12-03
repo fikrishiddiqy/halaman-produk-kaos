@@ -1,0 +1,85 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #8b0909;
+    margin: 20px;
+}
+
+h1 {
+    color: #333333 ;
+}
+
+h3 {
+    color: #2c7a4b;
+}
+
+img {
+    border-radius: 12px;
+    background-color: aquamarine;
+}
+
+.kartu {
+    background-color: white;
+    max-width: 360px;
+    padding: 20px;
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+    margin: 20px auto;
+}
+
+.kartu img {
+    width: 100%;
+    height: auto;
+}
+
+.ukuran {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.ukuran li {
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    padding: 6px 12px;
+    cursor: pointer;
+}
+.ukuran li.dipilih {
+    background-color: #2c7a4b;
+    color: white;
+    border-color: #2c7a4b;
+}
+
+.harga {
+    font-size: 20px;
+    font-weight: bold;
+    color: #2c7a4b;
+}
+
+.tombol {
+    display: inline-block;
+    background-color: #2c7a4b;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.tombol:hover {
+    background-color: #1f5c37;
+}
+
+@media (max-width: 480px) {
+    body {
+        margin: 10px;
+    }
+
+    .kartu {
+        padding: 12px;
+    }
+
+    .harga {
+        font-size: 18px;
+    }
+}
